@@ -1,0 +1,11 @@
+.claude
+dist
+image
+logs/slow.log
+out
+video/node_modules
+video/out/demo.mp4
+CLAUDE.md
+user_manual.md
+.idea
+/video/
